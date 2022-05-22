@@ -4,6 +4,6 @@ Welcome to the store-front wiki!
 
 TailWind:
 
-[Cheat Sheet](https://tailwindcomponents.com/cheatsheet/)
+[tailwindcomponents - Cheat Sheet](https://tailwindcomponents.com/cheatsheet/)
 
-[Traversy Media Tailwind Crash Course](https://youtu.be/dFgzHOX84xQ)
+[Traversy Media - Tailwind Crash Course](https://youtu.be/dFgzHOX84xQ)
